@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 55">
+  <!-- 性能下降：仪表盘+指针偏红 -->
+  <defs>
+    <linearGradient id="pgBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEBEE"/>
+      <stop offset="100%" stop-color="#FFCDD2"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="66" height="51" rx="8" fill="url(#pgBg)" stroke="#EF9A9A" stroke-width="1.2"/>
+  <!-- 仪表盘弧 -->
+  <path d="M15,42 A22,22 0 0,1 55,42" fill="none" stroke="#E0E0E0" stroke-width="4" stroke-linecap="round"/>
+  <!-- 绿色区 -->
+  <path d="M15,42 A22,22 0 0,1 24,24" fill="none" stroke="#43A047" stroke-width="4" stroke-linecap="round"/>
+  <!-- 黄色区 -->
+  <path d="M24,24 A22,22 0 0,1 35,20" fill="none" stroke="#EF6C00" stroke-width="4" stroke-linecap="round"/>
+  <!-- 红色区 -->
+  <path d="M35,20 A22,22 0 0,1 55,42" fill="none" stroke="#EF5350" stroke-width="4" stroke-linecap="round"/>
+  <!-- 指针(偏向红色) -->
+  <line x1="35" y1="40" x2="50" y2="26" stroke="#D32F2F" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="35" cy="40" r="3" fill="#D32F2F"/>
+  <!-- 刻度数字 -->
+  <text x="12" y="48" font-family="Arial,sans-serif" font-size="5" fill="#43A047">0</text>
+  <text x="55" y="48" font-family="Arial,sans-serif" font-size="5" fill="#EF5350">100</text>
+  <!-- 下降箭头 -->
+  <polygon points="60,8 64,14 62,14 62,20 58,20 58,14 56,14" fill="#EF5350" opacity="0.7"/>
+</svg>

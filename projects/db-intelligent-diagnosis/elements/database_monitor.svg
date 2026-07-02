@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 数据库运行状态感知：数据库圆柱体+心跳脉冲线 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 60">
+  <!-- 数据库圆柱体 -->
+  <ellipse cx="25" cy="15" rx="18" ry="7" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <rect x="7" y="15" width="36" height="28" fill="#E3F2FD" stroke="none"/>
+  <line x1="7" y1="15" x2="7" y2="43" stroke="#1565C0" stroke-width="1.5"/>
+  <line x1="43" y1="15" x2="43" y2="43" stroke="#1565C0" stroke-width="1.5"/>
+  <ellipse cx="25" cy="43" rx="18" ry="7" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <!-- 中间层线 -->
+  <path d="M7,25 Q25,32 43,25" fill="none" stroke="#1565C0" stroke-width="0.8" opacity="0.5"/>
+  <path d="M7,34 Q25,41 43,34" fill="none" stroke="#1565C0" stroke-width="0.8" opacity="0.5"/>
+  <!-- 心跳脉冲 -->
+  <polyline points="45,30 50,30 53,18 56,42 59,26 62,30 67,30" 
+            fill="none" stroke="#43A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

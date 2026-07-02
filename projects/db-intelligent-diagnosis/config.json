@@ -1,0 +1,15 @@
+{
+  "title": "数据库智能故障诊断与根因分析",
+  "created_at": "2026-06-30",
+  "framework": "linear-flow",
+  "status": "completed",
+  "elements_count": 12,
+  "framework_type": "linear-flow",
+  "stages": ["多源数据采集", "异常识别", "智能诊断", "根因定位", "故障处置"],
+  "output_files": {
+    "svg": "final.svg",
+    "png_150dpi": "final.png",
+    "png_300dpi": "final_hires.png",
+    "framework": "framework.svg"
+  }
+}

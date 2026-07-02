@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 搜索/检索图标：蓝色圆底+放大镜，适用于检索/搜索/RAG场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+  <circle cx="25" cy="25" r="22" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <circle cx="21" cy="22" r="9" fill="none" stroke="#1565C0" stroke-width="2.5"/>
+  <line x1="28" y1="28" x2="36" y2="36" stroke="#1565C0" stroke-width="3" stroke-linecap="round"/>
+</svg>

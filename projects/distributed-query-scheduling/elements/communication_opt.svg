@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 通信优化：网络拓扑+加速箭头 -->
+  <!-- 节点 -->
+  <circle cx="16" cy="20" r="6" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <circle cx="48" cy="20" r="6" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <circle cx="16" cy="48" r="6" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="6" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <!-- 优化连线(粗线代表优化通道) -->
+  <line x1="22" y1="20" x2="42" y2="20" stroke="#1565C0" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="26" x2="16" y2="42" stroke="#1565C0" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <line x1="48" y1="26" x2="48" y2="42" stroke="#1565C0" stroke-width="1.2" stroke-dasharray="4,2"/>
+  <line x1="22" y1="48" x2="42" y2="48" stroke="#1565C0" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 对角优化 -->
+  <line x1="21" y1="24" x2="43" y2="44" stroke="#43A047" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- 加速标记 -->
+  <path d="M30 30 L36 34 L30 38" fill="none" stroke="#EF6C00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 30 L40 34 L34 38" fill="none" stroke="#EF6C00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <!-- 小数据包 -->
+  <rect x="30" y="17" width="4" height="4" rx="1" fill="#FFB74D"/>
+  <rect x="30" y="45" width="4" height="4" rx="1" fill="#FFB74D"/>
+</svg>

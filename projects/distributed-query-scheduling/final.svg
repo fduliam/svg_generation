@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <!-- 分布式查询调度 - 最终成品 -->
+  
+  <!-- 背景渐变 -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F8FAFE;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#F0F4F8;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="flowArrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#90A4AE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  
+  <rect width="960" height="400" fill="url(#bgGrad)" rx="12"/>
+  
+  <!-- 标题区域 -->
+  <text x="480" y="38" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="bold" fill="#263238">分布式查询调度流程</text>
+  <text x="480" y="58" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#78909C">Distributed Query Scheduling Pipeline</text>
+  
+  <!-- ========== 节点1: 查询分解 ========== -->
+  <g filter="url(#cardShadow)">
+    <rect x="30" y="80" width="155" height="210" rx="8" fill="#FFFFFF"/>
+    <rect x="30" y="80" width="155" height="5" rx="8" ry="2.5" fill="#1565C0"/>
+  </g>
+  <!-- 图标区域 -->
+  <g transform="translate(75, 95)">
+    <rect x="0" y="0" width="38" height="46" rx="4" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.2"/>
+    <line x1="6" y1="10" x2="32" y2="10" stroke="#1565C0" stroke-width="1" stroke-linecap="round"/>
+    <line x1="6" y1="16" x2="32" y2="16" stroke="#1565C0" stroke-width="1" stroke-linecap="round"/>
+    <line x1="6" y1="22" x2="26" y2="22" stroke="#1565C0" stroke-width="1" stroke-linecap="round"/>
+    <path d="M19 32 L11 42" stroke="#1565C0" stroke-width="1.2" fill="none"/>
+    <path d="M19 32 L19 42" stroke="#1565C0" stroke-width="1.2" fill="none"/>
+    <path d="M19 32 L27 42" stroke="#1565C0" stroke-width="1.2" fill="none"/>
+    <rect x="7" y="42" width="8" height="5" rx="1.5" fill="#BBDEFB" stroke="#1565C0" stroke-width="0.8"/>
+    <rect x="15" y="42" width="8" height="5" rx="1.5" fill="#BBDEFB" stroke="#1565C0" stroke-width="0.8"/>
+    <rect x="23" y="42" width="8" height="5" rx="1.5" fill="#BBDEFB" stroke="#1565C0" stroke-width="0.8"/>
+  </g>
+  <!-- 文字 -->
+  <text x="107" y="210" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">查询分解</text>
+  <text x="107" y="232" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">DAG 拓扑划分</text>
+  <text x="107" y="248" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">生成子任务图</text>
+  <!-- 步骤编号 -->
+  <circle cx="50" cy="272" r="9" fill="#1565C0"/>
+  <text x="50" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">1</text>
+  
+  <!-- 箭头 1→2 -->
+  <line x1="190" y1="185" x2="218" y2="185" stroke="#90A4AE" stroke-width="2.2" marker-end="url(#flowArrow)"/>
+  
+  <!-- ========== 节点2: 调度分配 ========== -->
+  <g filter="url(#cardShadow)">
+    <rect x="222" y="80" width="155" height="210" rx="8" fill="#FFFFFF"/>
+    <rect x="222" y="80" width="155" height="5" rx="8" ry="2.5" fill="#43A047"/>
+  </g>
+  <!-- 图标区域 -->
+  <g transform="translate(270, 100)">
+    <circle cx="19" cy="18" r="12" fill="#E8F5E9" stroke="#43A047" stroke-width="1.2"/>
+    <circle cx="19" cy="18" r="5" fill="none" stroke="#43A047" stroke-width="1.2"/>
+    <circle cx="19" cy="18" r="2" fill="#43A047"/>
+    <path d="M19 4 L20.5 8 L17.5 8 Z" fill="#43A047"/>
+    <path d="M19 32 L20.5 28 L17.5 28 Z" fill="#43A047"/>
+    <path d="M5 18 L9 19.5 L9 16.5 Z" fill="#43A047"/>
+    <path d="M33 18 L29 19.5 L29 16.5 Z" fill="#43A047"/>
+    <!-- 分发 -->
+    <line x1="10" y1="34" x2="6" y2="42" stroke="#43A047" stroke-width="1.2"/>
+    <line x1="19" y1="34" x2="19" y2="42" stroke="#43A047" stroke-width="1.2"/>
+    <line x1="28" y1="34" x2="32" y2="42" stroke="#43A047" stroke-width="1.2"/>
+    <circle cx="6" cy="44" r="2.5" fill="#A5D6A7"/>
+    <circle cx="19" cy="44" r="2.5" fill="#A5D6A7"/>
+    <circle cx="32" cy="44" r="2.5" fill="#A5D6A7"/>
+  </g>
+  <!-- 文字 -->
+  <text x="299" y="210" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#43A047">调度分配</text>
+  <text x="299" y="232" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">资源感知调度</text>
+  <text x="299" y="248" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">智能任务路由</text>
+  <circle cx="242" cy="272" r="9" fill="#43A047"/>
+  <text x="242" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">2</text>
+  
+  <!-- 箭头 2→3 -->
+  <line x1="382" y1="185" x2="410" y2="185" stroke="#90A4AE" stroke-width="2.2" marker-end="url(#flowArrow)"/>
+  
+  <!-- ========== 节点3: 异构执行 ========== -->
+  <g filter="url(#cardShadow)">
+    <rect x="414" y="80" width="155" height="210" rx="8" fill="#FFFFFF"/>
+    <rect x="414" y="80" width="155" height="5" rx="8" ry="2.5" fill="#EF6C00"/>
+  </g>
+  <!-- 图标区域 -->
+  <g transform="translate(460, 96)">
+    <!-- 大服务器 -->
+    <rect x="0" y="8" width="16" height="22" rx="2.5" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.2"/>
+    <rect x="2" y="11" width="12" height="2.5" rx="1" fill="#FFB74D"/>
+    <rect x="2" y="15" width="12" height="2.5" rx="1" fill="#FFB74D"/>
+    <rect x="2" y="19" width="12" height="2.5" rx="1" fill="#FFB74D"/>
+    <circle cx="5" cy="26" r="1.2" fill="#EF6C00"/>
+    <circle cx="10" cy="26" r="1.2" fill="#43A047"/>
+    <!-- 中服务器 -->
+    <rect x="20" y="14" width="14" height="16" rx="2.5" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.2"/>
+    <rect x="22" y="17" width="10" height="2.5" rx="1" fill="#FFB74D"/>
+    <rect x="22" y="21" width="10" height="2.5" rx="1" fill="#FFB74D"/>
+    <circle cx="25" cy="27" r="1.2" fill="#EF6C00"/>
+    <circle cx="29" cy="27" r="1.2" fill="#43A047"/>
+    <!-- 小服务器 -->
+    <rect x="38" y="18" width="14" height="12" rx="2.5" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.2"/>
+    <rect x="40" y="21" width="10" height="2.5" rx="1" fill="#FFB74D"/>
+    <circle cx="43" cy="27" r="1.2" fill="#EF6C00"/>
+    <circle cx="47" cy="27" r="1.2" fill="#43A047"/>
+    <!-- 网络连线 -->
+    <line x1="8" y1="34" x2="8" y2="40" stroke="#EF6C00" stroke-width="0.8"/>
+    <line x1="27" y1="34" x2="27" y2="40" stroke="#EF6C00" stroke-width="0.8"/>
+    <line x1="45" y1="34" x2="45" y2="40" stroke="#EF6C00" stroke-width="0.8"/>
+    <line x1="8" y1="40" x2="45" y2="40" stroke="#EF6C00" stroke-width="1" stroke-dasharray="3,2"/>
+  </g>
+  <!-- 文字 -->
+  <text x="491" y="210" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#EF6C00">异构执行</text>
+  <text x="491" y="232" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">多节点并行计算</text>
+  <text x="491" y="248" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">适配硬件差异</text>
+  <circle cx="434" cy="272" r="9" fill="#EF6C00"/>
+  <text x="434" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">3</text>
+  
+  <!-- 箭头 3→4 -->
+  <line x1="574" y1="185" x2="602" y2="185" stroke="#90A4AE" stroke-width="2.2" marker-end="url(#flowArrow)"/>
+  
+  <!-- ========== 节点4: 负载均衡 ========== -->
+  <g filter="url(#cardShadow)">
+    <rect x="606" y="80" width="155" height="210" rx="8" fill="#FFFFFF"/>
+    <rect x="606" y="80" width="155" height="5" rx="8" ry="2.5" fill="#1565C0"/>
+  </g>
+  <!-- 图标区域 -->
+  <g transform="translate(654, 96)">
+    <!-- 天平支柱 -->
+    <rect x="24" y="30" width="4" height="14" rx="1" fill="#1565C0"/>
+    <rect x="18" y="43" width="16" height="3" rx="1.5" fill="#1565C0"/>
+    <!-- 横杆 -->
+    <line x1="6" y1="26" x2="46" y2="26" stroke="#1565C0" stroke-width="2" stroke-linecap="round"/>
+    <!-- 支点 -->
+    <polygon points="26,22 23,28 29,28" fill="#1565C0"/>
+    <!-- 左盘 -->
+    <path d="M6 26 L3 33 L9 33 Z" fill="none" stroke="#43A047" stroke-width="1.2"/>
+    <rect x="2" y="33" width="8" height="2.5" rx="1" fill="#A5D6A7"/>
+    <!-- 右盘 -->
+    <path d="M46 26 L43 33 L49 33 Z" fill="none" stroke="#43A047" stroke-width="1.2"/>
+    <rect x="42" y="33" width="8" height="2.5" rx="1" fill="#A5D6A7"/>
+    <!-- 负载条 -->
+    <rect x="2" y="10" width="5" height="12" rx="1" fill="#E8F5E9" stroke="#43A047" stroke-width="0.8"/>
+    <rect x="2" y="15" width="5" height="7" rx="1" fill="#43A047" opacity="0.5"/>
+    <rect x="45" y="10" width="5" height="12" rx="1" fill="#E8F5E9" stroke="#43A047" stroke-width="0.8"/>
+    <rect x="45" y="18" width="5" height="4" rx="1" fill="#43A047" opacity="0.5"/>
+  </g>
+  <!-- 文字 -->
+  <text x="683" y="210" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#1565C0">负载均衡</text>
+  <text x="683" y="232" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">全局资源协调</text>
+  <text x="683" y="248" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">动态负载调整</text>
+  <circle cx="626" cy="272" r="9" fill="#1565C0"/>
+  <text x="626" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">4</text>
+  
+  <!-- 箭头 4→5 -->
+  <line x1="766" y1="185" x2="794" y2="185" stroke="#90A4AE" stroke-width="2.2" marker-end="url(#flowArrow)"/>
+  
+  <!-- ========== 节点5: 通信优化 ========== -->
+  <g filter="url(#cardShadow)">
+    <rect x="798" y="80" width="155" height="210" rx="8" fill="#FFFFFF"/>
+    <rect x="798" y="80" width="155" height="5" rx="8" ry="2.5" fill="#43A047"/>
+  </g>
+  <!-- 图标区域 -->
+  <g transform="translate(845, 96)">
+    <!-- 网络拓扑节点 -->
+    <circle cx="8" cy="10" r="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+    <circle cx="42" cy="10" r="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+    <circle cx="8" cy="38" r="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+    <circle cx="42" cy="38" r="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+    <!-- 优化连线 -->
+    <line x1="13" y1="10" x2="37" y2="10" stroke="#1565C0" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="15" x2="8" y2="33" stroke="#1565C0" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="42" y1="15" x2="42" y2="33" stroke="#1565C0" stroke-width="1" stroke-dasharray="3,2"/>
+    <line x1="13" y1="38" x2="37" y2="38" stroke="#1565C0" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="14" x2="38" y2="34" stroke="#43A047" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- 加速标记 -->
+    <path d="M20 21 L26 24 L20 27" fill="none" stroke="#EF6C00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M25 21 L31 24 L25 27" fill="none" stroke="#EF6C00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.5"/>
+  </g>
+  <!-- 文字 -->
+  <text x="875" y="210" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="bold" fill="#43A047">通信优化</text>
+  <text x="875" y="232" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">减少跨节点 I/O</text>
+  <text x="875" y="248" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#546E7A">同步开销最小化</text>
+  <circle cx="818" cy="272" r="9" fill="#43A047"/>
+  <text x="818" y="276" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="9" fill="#FFFFFF" font-weight="bold">5</text>
+  
+  <!-- 底部标注线 -->
+  <line x1="80" y1="330" x2="880" y2="330" stroke="#E0E0E0" stroke-width="1" stroke-dasharray="6,4"/>
+  <text x="480" y="352" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#90A4AE">DAG-based 调度  |  资源感知任务分配  |  跨节点 I/O 与同步开销优化</text>
+  
+  <!-- 底部分隔装饰点 -->
+  <circle cx="340" cy="352" r="2" fill="#BDBDBD"/>
+  <circle cx="620" cy="352" r="2" fill="#BDBDBD"/>
+</svg>

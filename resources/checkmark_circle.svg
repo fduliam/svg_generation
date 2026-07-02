@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 勾选成功圆圈：绿色圆底+白勾，适用于验证通过/完成/成功状态 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <circle cx="22" cy="22" r="18" fill="#E8F5E9" stroke="#43A047" stroke-width="1.8"/>
+  <path d="M14,22 L20,28 L31,17" fill="none" stroke="#43A047" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

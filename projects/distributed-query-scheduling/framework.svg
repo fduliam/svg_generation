@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380">
+  <!-- 分布式查询调度框架图 - 线性流程 -->
+  
+  <!-- 背景 -->
+  <rect width="960" height="380" fill="#FAFBFC" rx="12"/>
+  
+  <!-- 标题 -->
+  <text x="480" y="36" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="bold" fill="#263238">分布式查询调度流程</text>
+  
+  <!-- 节点1: 查询分解 -->
+  <rect x="40" y="70" width="150" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5"/>
+  <rect x="40" y="70" width="150" height="6" rx="8" ry="3" fill="#1565C0"/>
+  <text x="115" y="160" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#1565C0">查询分解</text>
+  <text x="115" y="180" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">DAG拓扑划分</text>
+  <text x="115" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">生成子任务</text>
+  
+  <!-- 箭头1→2 -->
+  <line x1="195" y1="160" x2="225" y2="160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 节点2: 调度分配 -->
+  <rect x="230" y="70" width="150" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5"/>
+  <rect x="230" y="70" width="150" height="6" rx="8" ry="3" fill="#43A047"/>
+  <text x="305" y="160" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#43A047">调度分配</text>
+  <text x="305" y="180" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">资源感知调度</text>
+  <text x="305" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">任务路由</text>
+  
+  <!-- 箭头2→3 -->
+  <line x1="385" y1="160" x2="415" y2="160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 节点3: 异构执行 -->
+  <rect x="420" y="70" width="150" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5"/>
+  <rect x="420" y="70" width="150" height="6" rx="8" ry="3" fill="#EF6C00"/>
+  <text x="495" y="160" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#EF6C00">异构执行</text>
+  <text x="495" y="180" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">多节点并行</text>
+  <text x="495" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">适配异构性</text>
+  
+  <!-- 箭头3→4 -->
+  <line x1="575" y1="160" x2="605" y2="160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 节点4: 负载均衡 -->
+  <rect x="610" y="70" width="150" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5"/>
+  <rect x="610" y="70" width="150" height="6" rx="8" ry="3" fill="#1565C0"/>
+  <text x="685" y="160" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#1565C0">负载均衡</text>
+  <text x="685" y="180" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">全局资源协调</text>
+  <text x="685" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">动态调整</text>
+  
+  <!-- 箭头4→5 -->
+  <line x1="765" y1="160" x2="795" y2="160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#arrowhead)"/>
+  
+  <!-- 节点5: 通信优化 -->
+  <rect x="800" y="70" width="150" height="180" rx="8" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5"/>
+  <rect x="800" y="70" width="150" height="6" rx="8" ry="3" fill="#43A047"/>
+  <text x="875" y="160" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="bold" fill="#43A047">通信优化</text>
+  <text x="875" y="180" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">减少跨节点I/O</text>
+  <text x="875" y="195" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#616161">同步开销优化</text>
+  
+  <!-- 底部标注 -->
+  <text x="480" y="310" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="11" fill="#9E9E9E">DAG-based 调度 &amp; 资源感知型任务分配</text>
+  
+  <!-- 箭头定义 -->
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8" fill="none" stroke="#BDBDBD" stroke-width="1.5"/>
+    </marker>
+  </defs>
+</svg>

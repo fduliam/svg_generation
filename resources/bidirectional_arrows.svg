@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 双向粗箭头：上下两排带标签的对向箭头，适用于双向通信/请求响应场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 70" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <!-- 右向箭头 -->
+  <text x="45" y="10" text-anchor="middle" font-size="9" fill="#666">请求</text>
+  <rect x="10" y="16" width="55" height="7" rx="3.5" fill="#9E9E9E"/>
+  <polygon points="67,19.5 77,13 77,26" fill="#9E9E9E"/>
+  <!-- 左向箭头 -->
+  <polygon points="10,49.5 0,43 0,56" fill="#9E9E9E"/>
+  <rect x="10" y="46" width="55" height="7" rx="3.5" fill="#9E9E9E"/>
+  <text x="45" y="68" text-anchor="middle" font-size="9" fill="#666">响应</text>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 机器人头像：蓝色方头+圆眼+嘴巴的简约机器人，适用于AI/智能体/Bot场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+  <circle cx="25" cy="25" r="22" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <rect x="15" y="18" width="20" height="14" rx="4" fill="#1565C0"/>
+  <circle cx="21" cy="24" r="2.5" fill="white"/>
+  <circle cx="29" cy="24" r="2.5" fill="white"/>
+  <rect x="22" y="29" width="6" height="2" rx="1" fill="white"/>
+  <!-- 天线 -->
+  <line x1="25" y1="5" x2="25" y2="12" stroke="#1565C0" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="25" cy="4" r="2" fill="#1565C0"/>
+</svg>

@@ -1,0 +1,476 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" font-family="'Microsoft YaHei','PingFang SC',Arial,sans-serif">
+  <defs>
+    <!-- 箭头标记 -->
+    <marker id="flowArrow" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#1565C0"/>
+    </marker>
+    <marker id="flowArrowGreen" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,1 L8,4 L0,7 Z" fill="#43A047"/>
+    </marker>
+    <!-- 元素内部箭头标记(避免ID冲突，加前缀) -->
+    <marker id="el_bcArr" markerWidth="4" markerHeight="4" refX="2" refY="2" orient="auto">
+      <path d="M0,0 L4,2 L0,4 Z" fill="#EF5350"/>
+    </marker>
+    <marker id="el_dfArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L6,4 L0,7 Z" fill="#1565C0"/>
+    </marker>
+    <!-- 卡片阴影 -->
+    <filter id="cardShadow" x="-5%" y="-5%" width="115%" height="120%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+    <filter id="titleShadow" x="-2%" y="-5%" width="104%" height="115%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <!-- 背景渐变 -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5F7FA"/>
+      <stop offset="100%" stop-color="#E8ECF1"/>
+    </linearGradient>
+    <!-- 阶段色彩渐变 -->
+    <linearGradient id="stage1Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="stage2Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EF6C00"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </linearGradient>
+    <linearGradient id="stage3Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7B1FA2"/>
+      <stop offset="100%" stop-color="#6A1B9A"/>
+    </linearGradient>
+    <linearGradient id="stage4Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C62828"/>
+      <stop offset="100%" stop-color="#B71C1C"/>
+    </linearGradient>
+    <linearGradient id="stage5Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+    <!-- 元素内部渐变(带前缀避免冲突) -->
+    <linearGradient id="el_adBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E3F2FD"/>
+      <stop offset="100%" stop-color="#BBDEFB"/>
+    </linearGradient>
+    <linearGradient id="el_bcBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3E5F5"/>
+      <stop offset="100%" stop-color="#E1BEE7"/>
+    </linearGradient>
+    <linearGradient id="el_deBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#C8E6C9"/>
+    </linearGradient>
+    <linearGradient id="el_brainGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="el_caBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0F7FA"/>
+      <stop offset="100%" stop-color="#B2EBF2"/>
+    </linearGradient>
+    <linearGradient id="el_rcBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3E0"/>
+      <stop offset="100%" stop-color="#FFE0B2"/>
+    </linearGradient>
+    <linearGradient id="el_afBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8EAF6"/>
+      <stop offset="100%" stop-color="#C5CAE9"/>
+    </linearGradient>
+    <linearGradient id="el_frBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#C8E6C9"/>
+    </linearGradient>
+    <linearGradient id="el_pgBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEBEE"/>
+      <stop offset="100%" stop-color="#FFCDD2"/>
+    </linearGradient>
+    <linearGradient id="el_cnBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="100%" stop-color="#FFECB3"/>
+    </linearGradient>
+    <linearGradient id="el_rbBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="100%" stop-color="#F8BBD0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ===== 背景 ===== -->
+  <rect width="1200" height="650" fill="url(#bgGrad)" rx="12"/>
+  <rect x="15" y="15" width="1170" height="620" rx="10" fill="none" stroke="#CBD5E0" stroke-width="1" opacity="0.5"/>
+
+  <!-- ===== 标题区域 ===== -->
+  <g filter="url(#titleShadow)">
+    <rect x="300" y="25" width="600" height="50" rx="25" fill="#fff"/>
+    <rect x="300" y="25" width="600" height="50" rx="25" fill="#1565C0" opacity="0.06"/>
+  </g>
+  <text x="600" y="57" text-anchor="middle" font-size="22" fill="#1565C0" font-weight="bold">数据库智能故障诊断与根因分析</text>
+
+  <!-- ===== 阶段1：多源数据采集 ===== -->
+  <g transform="translate(40, 110)">
+    <g filter="url(#cardShadow)">
+      <rect width="200" height="250" rx="12" fill="#fff"/>
+    </g>
+    <rect width="200" height="42" rx="12" fill="url(#stage1Grad)"/>
+    <rect y="30" width="200" height="12" fill="url(#stage1Grad)"/>
+    <text x="100" y="28" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">多源数据采集</text>
+    <!-- database_monitor 元素 (viewBox 0 0 70 60, 放到65,55) -->
+    <g transform="translate(65, 55)">
+      <ellipse cx="25" cy="15" rx="18" ry="7" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+      <rect x="7" y="15" width="36" height="28" fill="#E3F2FD" stroke="none"/>
+      <line x1="7" y1="15" x2="7" y2="43" stroke="#1565C0" stroke-width="1.5"/>
+      <line x1="43" y1="15" x2="43" y2="43" stroke="#1565C0" stroke-width="1.5"/>
+      <ellipse cx="25" cy="43" rx="18" ry="7" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+      <path d="M7,25 Q25,32 43,25" fill="none" stroke="#1565C0" stroke-width="0.8" opacity="0.5"/>
+      <path d="M7,34 Q25,41 43,34" fill="none" stroke="#1565C0" stroke-width="0.8" opacity="0.5"/>
+      <polyline points="45,30 50,30 53,18 56,42 59,26 62,30 67,30" fill="none" stroke="#43A047" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- multi_source_collector 元素 (nested SVG with viewBox) -->
+    <svg x="20" y="125" width="160" height="55" viewBox="0 0 80 65" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="22" height="16" rx="3" fill="#BBDEFB" stroke="#1565C0" stroke-width="1"/>
+      <rect x="5" y="6" width="8" height="8" rx="1" fill="#1565C0" opacity="0.3"/>
+      <rect x="15" y="6" width="3" height="4" rx="0.5" fill="#1565C0"/>
+      <rect x="15" y="11" width="5" height="2" rx="0.5" fill="#1565C0" opacity="0.5"/>
+      <rect x="2" y="44" width="22" height="16" rx="3" fill="#C8E6C9" stroke="#43A047" stroke-width="1"/>
+      <rect x="5" y="48" width="16" height="2" rx="1" fill="#43A047" opacity="0.6"/>
+      <rect x="5" y="52" width="12" height="2" rx="1" fill="#43A047" opacity="0.4"/>
+      <rect x="5" y="56" width="14" height="2" rx="1" fill="#43A047" opacity="0.3"/>
+      <rect x="2" y="23" width="22" height="16" rx="3" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1"/>
+      <circle cx="12" cy="31" r="5" fill="none" stroke="#EF6C00" stroke-width="1.2"/>
+      <text x="12" y="34" text-anchor="middle" font-size="7" fill="#EF6C00" font-weight="bold">!</text>
+      <line x1="24" y1="10" x2="48" y2="28" stroke="#90A4AE" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <line x1="24" y1="31" x2="48" y2="31" stroke="#90A4AE" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <line x1="24" y1="52" x2="48" y2="34" stroke="#90A4AE" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <circle cx="58" cy="31" r="14" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+      <path d="M52,28 L55,31 L52,34 M58,28 L61,31 L58,34 M64,28 L67,31 L64,34" fill="none" stroke="#1565C0" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+    <!-- 子项文字 -->
+    <text x="100" y="200" text-anchor="middle" font-size="11" fill="#37474F">性能指标</text>
+    <text x="100" y="216" text-anchor="middle" font-size="11" fill="#37474F">日志信息</text>
+    <text x="100" y="232" text-anchor="middle" font-size="11" fill="#37474F">事件记录</text>
+  </g>
+
+  <!-- ===== 连接箭头 1→2 ===== -->
+  <line x1="250" y1="235" x2="278" y2="235" stroke="#1565C0" stroke-width="2.5" marker-end="url(#flowArrow)"/>
+
+  <!-- ===== 阶段2：异常识别 ===== -->
+  <g transform="translate(285, 110)">
+    <g filter="url(#cardShadow)">
+      <rect width="200" height="250" rx="12" fill="#fff"/>
+    </g>
+    <rect width="200" height="42" rx="12" fill="url(#stage2Grad)"/>
+    <rect y="30" width="200" height="12" fill="url(#stage2Grad)"/>
+    <text x="100" y="28" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">异常识别</text>
+    <!-- anomaly_detector 元素 (viewBox 0 0 70 65) -->
+    <g transform="translate(65, 55)">
+      <rect x="2" y="2" width="66" height="61" rx="8" fill="url(#el_adBg)" stroke="#90CAF9" stroke-width="1.2"/>
+      <polyline points="8,45 16,40 22,42 28,38 34,20 38,12 42,30 48,36 54,34 62,38" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="8" y="30" width="54" height="16" rx="2" fill="#1565C0" opacity="0.08"/>
+      <line x1="8" y1="30" x2="62" y2="30" stroke="#1565C0" stroke-width="0.6" stroke-dasharray="3,2" opacity="0.4"/>
+      <line x1="8" y1="46" x2="62" y2="46" stroke="#1565C0" stroke-width="0.6" stroke-dasharray="3,2" opacity="0.4"/>
+      <circle cx="38" cy="12" r="5" fill="#EF5350" opacity="0.2"/>
+      <circle cx="38" cy="12" r="2.5" fill="#EF5350"/>
+      <circle cx="48" cy="16" r="7" fill="none" stroke="#EF6C00" stroke-width="1.8"/>
+      <line x1="53" y1="21" x2="58" y2="26" stroke="#EF6C00" stroke-width="2" stroke-linecap="round"/>
+      <text x="38" y="56" font-family="Arial,sans-serif" font-size="7" fill="#EF5350" text-anchor="middle" font-weight="bold">!</text>
+    </g>
+    <!-- baseline_comparison 元素 (nested SVG with viewBox) -->
+    <svg x="15" y="130" width="170" height="55" viewBox="0 0 75 60" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="71" height="56" rx="8" fill="url(#el_bcBg)" stroke="#CE93D8" stroke-width="1.2"/>
+      <line x1="12" y1="10" x2="12" y2="48" stroke="#7B1FA2" stroke-width="1" opacity="0.5"/>
+      <line x1="12" y1="48" x2="68" y2="48" stroke="#7B1FA2" stroke-width="1" opacity="0.5"/>
+      <polyline points="12,35 22,32 32,34 42,30 52,33 62,31" fill="none" stroke="#7B1FA2" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.6"/>
+      <polyline points="12,36 22,30 32,28 42,15 52,22 62,34" fill="none" stroke="#1565C0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="32,34 42,30 52,33 52,22 42,15 32,28" fill="#EF5350" opacity="0.15"/>
+      <line x1="42" y1="30" x2="42" y2="15" stroke="#EF5350" stroke-width="1.2" marker-end="url(#el_bcArr)"/>
+      <line x1="16" y1="8" x2="24" y2="8" stroke="#7B1FA2" stroke-width="1.2" stroke-dasharray="3,1.5"/>
+      <text x="26" y="10" font-family="Arial,sans-serif" font-size="5" fill="#7B1FA2">基线</text>
+      <line x1="42" y1="8" x2="50" y2="8" stroke="#1565C0" stroke-width="1.5"/>
+      <text x="52" y="10" font-family="Arial,sans-serif" font-size="5" fill="#1565C0">当前</text>
+    </svg>
+    <!-- 描述 -->
+    <text x="100" y="206" text-anchor="middle" font-size="11" fill="#37474F">性能下降检测</text>
+    <text x="100" y="222" text-anchor="middle" font-size="11" fill="#37474F">连接异常监测</text>
+    <text x="100" y="238" text-anchor="middle" font-size="11" fill="#37474F">资源瓶颈预警</text>
+  </g>
+
+  <!-- ===== 连接箭头 2→3 ===== -->
+  <line x1="495" y1="235" x2="523" y2="235" stroke="#EF6C00" stroke-width="2.5" marker-end="url(#flowArrow)"/>
+
+  <!-- ===== 阶段3：智能诊断 ===== -->
+  <g transform="translate(530, 110)">
+    <g filter="url(#cardShadow)">
+      <rect width="200" height="250" rx="12" fill="#fff"/>
+    </g>
+    <rect width="200" height="42" rx="12" fill="url(#stage3Grad)"/>
+    <rect y="30" width="200" height="12" fill="url(#stage3Grad)"/>
+    <text x="100" y="28" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">智能诊断</text>
+    <!-- diagnosis_engine 元素 (viewBox 0 0 70 70) -->
+    <g transform="translate(65, 52)">
+      <rect x="2" y="2" width="66" height="66" rx="10" fill="url(#el_deBg)" stroke="#81C784" stroke-width="1.2"/>
+      <path d="M35,14 C28,14 22,18 22,26 C22,30 24,33 27,35 C25,37 24,40 24,43 C24,48 28,52 35,52 C42,52 46,48 46,43 C46,40 45,37 43,35 C46,33 48,30 48,26 C48,18 42,14 35,14 Z" fill="url(#el_brainGrad)" opacity="0.85"/>
+      <path d="M30,22 Q35,28 30,34" fill="none" stroke="#fff" stroke-width="1" opacity="0.6"/>
+      <path d="M40,22 Q35,28 40,34" fill="none" stroke="#fff" stroke-width="1" opacity="0.6"/>
+      <path d="M28,28 Q35,24 42,28" fill="none" stroke="#fff" stroke-width="0.8" opacity="0.5"/>
+      <circle cx="22" cy="26" r="2" fill="#43A047"/>
+      <circle cx="48" cy="26" r="2" fill="#43A047"/>
+      <circle cx="24" cy="43" r="2" fill="#43A047"/>
+      <circle cx="46" cy="43" r="2" fill="#43A047"/>
+      <line x1="8" y1="26" x2="20" y2="26" stroke="#43A047" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <line x1="50" y1="26" x2="62" y2="26" stroke="#43A047" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <line x1="8" y1="43" x2="22" y2="43" stroke="#43A047" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <line x1="48" y1="43" x2="62" y2="43" stroke="#43A047" stroke-width="1" stroke-dasharray="2,1.5"/>
+      <circle cx="58" cy="12" r="5" fill="none" stroke="#EF6C00" stroke-width="1.2"/>
+      <circle cx="58" cy="12" r="2" fill="#EF6C00"/>
+      <line x1="58" y1="6" x2="58" y2="7" stroke="#EF6C00" stroke-width="1.5"/>
+      <line x1="58" y1="17" x2="58" y2="18" stroke="#EF6C00" stroke-width="1.5"/>
+      <line x1="52" y1="12" x2="53" y2="12" stroke="#EF6C00" stroke-width="1.5"/>
+      <line x1="63" y1="12" x2="64" y2="12" stroke="#EF6C00" stroke-width="1.5"/>
+      <text x="35" y="62" font-family="Arial,sans-serif" font-size="7" fill="#1565C0" text-anchor="middle" font-weight="bold">AI</text>
+    </g>
+    <!-- correlation_analysis 元素 (nested SVG with viewBox) -->
+    <svg x="10" y="132" width="180" height="55" viewBox="0 0 80 65" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="76" height="61" rx="8" fill="url(#el_caBg)" stroke="#80DEEA" stroke-width="1.2"/>
+      <line x1="20" y1="20" x2="40" y2="15" stroke="#1565C0" stroke-width="2" opacity="0.6"/>
+      <line x1="20" y1="20" x2="40" y2="35" stroke="#1565C0" stroke-width="1.2" opacity="0.4"/>
+      <line x1="40" y1="15" x2="60" y2="22" stroke="#EF6C00" stroke-width="2.5" opacity="0.7"/>
+      <line x1="40" y1="15" x2="40" y2="35" stroke="#1565C0" stroke-width="1.5" opacity="0.5"/>
+      <line x1="40" y1="35" x2="60" y2="22" stroke="#43A047" stroke-width="1.8" opacity="0.5"/>
+      <line x1="40" y1="35" x2="25" y2="48" stroke="#7B1FA2" stroke-width="1.2" opacity="0.4"/>
+      <line x1="40" y1="35" x2="58" y2="48" stroke="#EF5350" stroke-width="2" opacity="0.6"/>
+      <line x1="60" y1="22" x2="58" y2="48" stroke="#1565C0" stroke-width="1" opacity="0.3"/>
+      <circle cx="20" cy="20" r="6" fill="#1565C0"/>
+      <text x="20" y="22" font-family="Arial,sans-serif" font-size="5" fill="#fff" text-anchor="middle">CPU</text>
+      <circle cx="40" cy="15" r="6" fill="#43A047"/>
+      <text x="40" y="17" font-family="Arial,sans-serif" font-size="5" fill="#fff" text-anchor="middle">IO</text>
+      <circle cx="60" cy="22" r="7" fill="#EF6C00"/>
+      <text x="60" y="24" font-family="Arial,sans-serif" font-size="5" fill="#fff" text-anchor="middle">QPS</text>
+      <circle cx="40" cy="35" r="6" fill="#7B1FA2"/>
+      <text x="40" y="37" font-family="Arial,sans-serif" font-size="4.5" fill="#fff" text-anchor="middle">Mem</text>
+      <circle cx="25" cy="48" r="5" fill="#90A4AE"/>
+      <text x="25" y="50" font-family="Arial,sans-serif" font-size="4" fill="#fff" text-anchor="middle">Net</text>
+      <circle cx="58" cy="48" r="6" fill="#EF5350"/>
+      <text x="58" y="50" font-family="Arial,sans-serif" font-size="4" fill="#fff" text-anchor="middle">Lock</text>
+      <text x="52" y="14" font-family="Arial,sans-serif" font-size="4.5" fill="#EF6C00" font-weight="bold">0.92</text>
+    </svg>
+    <!-- 描述 -->
+    <text x="100" y="208" text-anchor="middle" font-size="11" fill="#37474F">历史基线对比</text>
+    <text x="100" y="224" text-anchor="middle" font-size="11" fill="#37474F">多指标关联分析</text>
+    <text x="100" y="240" text-anchor="middle" font-size="11" fill="#37474F">减少误报漏报</text>
+  </g>
+
+  <!-- ===== 连接箭头 3→4 ===== -->
+  <line x1="740" y1="235" x2="768" y2="235" stroke="#7B1FA2" stroke-width="2.5" marker-end="url(#flowArrow)"/>
+
+  <!-- ===== 阶段4：根因定位 ===== -->
+  <g transform="translate(775, 110)">
+    <g filter="url(#cardShadow)">
+      <rect width="200" height="250" rx="12" fill="#fff"/>
+    </g>
+    <rect width="200" height="42" rx="12" fill="url(#stage4Grad)"/>
+    <rect y="30" width="200" height="12" fill="url(#stage4Grad)"/>
+    <text x="100" y="28" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">根因定位</text>
+    <!-- root_cause_target 元素 (viewBox 0 0 65 65) -->
+    <g transform="translate(68, 55)">
+      <rect x="2" y="2" width="61" height="61" rx="8" fill="url(#el_rcBg)" stroke="#FFCC80" stroke-width="1.2"/>
+      <circle cx="32.5" cy="32.5" r="24" fill="none" stroke="#EF6C00" stroke-width="1.2" opacity="0.3"/>
+      <circle cx="32.5" cy="32.5" r="18" fill="none" stroke="#EF6C00" stroke-width="1.5" opacity="0.5"/>
+      <circle cx="32.5" cy="32.5" r="12" fill="none" stroke="#EF6C00" stroke-width="1.8" opacity="0.7"/>
+      <circle cx="32.5" cy="32.5" r="6" fill="#EF6C00" opacity="0.15"/>
+      <circle cx="32.5" cy="32.5" r="3" fill="#EF5350"/>
+      <line x1="32.5" y1="6" x2="32.5" y2="14" stroke="#EF6C00" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="32.5" y1="51" x2="32.5" y2="59" stroke="#EF6C00" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="6" y1="32.5" x2="14" y2="32.5" stroke="#EF6C00" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="51" y1="32.5" x2="59" y2="32.5" stroke="#EF6C00" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="32.5" y="35" font-family="Arial,sans-serif" font-size="5" fill="#fff" text-anchor="middle" font-weight="bold">RC</text>
+    </g>
+    <!-- alert_filter 元素 (nested SVG with viewBox) -->
+    <svg x="15" y="132" width="170" height="55" viewBox="0 0 70 60" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="66" height="56" rx="8" fill="url(#el_afBg)" stroke="#9FA8DA" stroke-width="1.2"/>
+      <circle cx="12" cy="16" r="3" fill="#EF5350"/>
+      <circle cx="12" cy="24" r="3" fill="#43A047"/>
+      <circle cx="12" cy="32" r="3" fill="#EF5350"/>
+      <circle cx="12" cy="40" r="3" fill="#EF6C00"/>
+      <circle cx="12" cy="48" r="3" fill="#43A047"/>
+      <path d="M24,10 L46,10 L40,30 L40,45 L30,45 L30,30 Z" fill="#3F51B5" opacity="0.2" stroke="#3F51B5" stroke-width="1.5"/>
+      <text x="35" y="24" font-family="Arial,sans-serif" font-size="6" fill="#3F51B5" text-anchor="middle" font-weight="bold">AI</text>
+      <line x1="15" y1="16" x2="26" y2="18" stroke="#90A4AE" stroke-width="0.8"/>
+      <line x1="15" y1="24" x2="26" y2="22" stroke="#90A4AE" stroke-width="0.8"/>
+      <line x1="15" y1="32" x2="28" y2="28" stroke="#90A4AE" stroke-width="0.8"/>
+      <line x1="15" y1="40" x2="28" y2="34" stroke="#90A4AE" stroke-width="0.8"/>
+      <line x1="15" y1="48" x2="28" y2="40" stroke="#90A4AE" stroke-width="0.8"/>
+      <line x1="40" y1="36" x2="50" y2="28" stroke="#43A047" stroke-width="1"/>
+      <circle cx="54" cy="24" r="3" fill="#43A047"/>
+      <circle cx="54" cy="32" r="3" fill="#43A047"/>
+      <text x="60" y="29" font-family="Arial,sans-serif" font-size="4.5" fill="#43A047">真</text>
+      <line x1="40" y1="42" x2="50" y2="46" stroke="#EF5350" stroke-width="1"/>
+      <circle cx="54" cy="44" r="3" fill="#EF5350" opacity="0.4"/>
+      <line x1="51.5" y1="41.5" x2="56.5" y2="46.5" stroke="#EF5350" stroke-width="1.2"/>
+      <line x1="56.5" y1="41.5" x2="51.5" y2="46.5" stroke="#EF5350" stroke-width="1.2"/>
+      <text x="60" y="46" font-family="Arial,sans-serif" font-size="4.5" fill="#EF5350">假</text>
+    </svg>
+    <!-- 描述 -->
+    <text x="100" y="208" text-anchor="middle" font-size="11" fill="#37474F">故障特征刻画</text>
+    <text x="100" y="224" text-anchor="middle" font-size="11" fill="#37474F">变化特征分析</text>
+    <text x="100" y="240" text-anchor="middle" font-size="11" fill="#37474F">精准定位根因</text>
+  </g>
+
+  <!-- ===== 连接箭头 4→5 ===== -->
+  <line x1="985" y1="235" x2="1013" y2="235" stroke="#C62828" stroke-width="2.5" marker-end="url(#flowArrowGreen)"/>
+
+  <!-- ===== 阶段5：故障处置 ===== -->
+  <g transform="translate(1020, 110)">
+    <g filter="url(#cardShadow)">
+      <rect width="155" height="250" rx="12" fill="#fff"/>
+    </g>
+    <rect width="155" height="42" rx="12" fill="url(#stage5Grad)"/>
+    <rect y="30" width="155" height="12" fill="url(#stage5Grad)"/>
+    <text x="78" y="28" text-anchor="middle" font-size="15" fill="#fff" font-weight="bold">故障处置</text>
+    <!-- fault_remediation 元素 (viewBox 0 0 65 65) -->
+    <g transform="translate(45, 55)">
+      <rect x="2" y="2" width="61" height="61" rx="8" fill="url(#el_frBg)" stroke="#A5D6A7" stroke-width="1.2"/>
+      <path d="M32.5,10 L48,18 L48,35 C48,46 32.5,55 32.5,55 C32.5,55 17,46 17,35 L17,18 Z" fill="#43A047" opacity="0.2" stroke="#43A047" stroke-width="1.5"/>
+      <g transform="translate(32.5,32) rotate(-45)">
+        <rect x="-2" y="-12" width="4" height="16" rx="1" fill="#1565C0"/>
+        <circle cx="0" cy="-14" r="5" fill="none" stroke="#1565C0" stroke-width="2"/>
+        <circle cx="0" cy="-14" r="2" fill="#1565C0"/>
+        <rect x="-3" y="4" width="6" height="4" rx="1" fill="#1565C0"/>
+      </g>
+      <polyline points="25,36 30,42 42,28" fill="none" stroke="#43A047" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 描述 -->
+    <text x="78" y="145" text-anchor="middle" font-size="11" fill="#37474F">提供可靠依据</text>
+    <text x="78" y="161" text-anchor="middle" font-size="11" fill="#37474F">故障处置执行</text>
+    <text x="78" y="177" text-anchor="middle" font-size="11" fill="#37474F">效果验证</text>
+  </g>
+
+  <!-- ===== 底部补充区域 ===== -->
+  <!-- 底部左侧：异常场景 -->
+  <g transform="translate(100, 420)">
+    <g filter="url(#cardShadow)">
+      <rect width="280" height="180" rx="12" fill="#fff"/>
+    </g>
+    <rect width="280" height="36" rx="12" fill="#1565C0" opacity="0.08"/>
+    <rect y="24" width="280" height="12" fill="#1565C0" opacity="0.08"/>
+    <text x="140" y="26" text-anchor="middle" font-size="13" fill="#1565C0" font-weight="bold">异常场景</text>
+    <!-- performance_gauge 元素 (nested SVG with viewBox) -->
+    <svg x="10" y="48" width="75" height="55" viewBox="0 0 70 55" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="66" height="51" rx="8" fill="url(#el_pgBg)" stroke="#EF9A9A" stroke-width="1.2"/>
+      <path d="M15,42 A22,22 0 0,1 55,42" fill="none" stroke="#E0E0E0" stroke-width="4" stroke-linecap="round"/>
+      <path d="M15,42 A22,22 0 0,1 24,24" fill="none" stroke="#43A047" stroke-width="4" stroke-linecap="round"/>
+      <path d="M24,24 A22,22 0 0,1 35,20" fill="none" stroke="#EF6C00" stroke-width="4" stroke-linecap="round"/>
+      <path d="M35,20 A22,22 0 0,1 55,42" fill="none" stroke="#EF5350" stroke-width="4" stroke-linecap="round"/>
+      <line x1="35" y1="40" x2="50" y2="26" stroke="#D32F2F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="35" cy="40" r="3" fill="#D32F2F"/>
+      <text x="12" y="48" font-family="Arial,sans-serif" font-size="5" fill="#43A047">0</text>
+      <text x="55" y="48" font-family="Arial,sans-serif" font-size="5" fill="#EF5350">100</text>
+      <polygon points="60,8 64,14 62,14 62,20 58,20 58,14 56,14" fill="#EF5350" opacity="0.7"/>
+    </svg>
+    <text x="47" y="120" text-anchor="middle" font-size="10" fill="#37474F">性能下降</text>
+    <!-- connection_anomaly 元素 (nested SVG with viewBox) -->
+    <svg x="100" y="48" width="75" height="55" viewBox="0 0 65 55" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="61" height="51" rx="8" fill="url(#el_cnBg)" stroke="#FFD54F" stroke-width="1.2"/>
+      <ellipse cx="16" cy="22" rx="8" ry="3" fill="#1565C0" opacity="0.8"/>
+      <rect x="8" y="22" width="16" height="12" fill="#1565C0" opacity="0.6"/>
+      <ellipse cx="16" cy="34" rx="8" ry="3" fill="#1565C0" opacity="0.5"/>
+      <rect x="44" y="18" width="14" height="18" rx="3" fill="#43A047" opacity="0.7"/>
+      <rect x="47" y="21" width="8" height="2" rx="1" fill="#fff" opacity="0.6"/>
+      <rect x="47" y="25" width="6" height="2" rx="1" fill="#fff" opacity="0.6"/>
+      <rect x="47" y="29" width="7" height="2" rx="1" fill="#fff" opacity="0.6"/>
+      <line x1="24" y1="28" x2="30" y2="28" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/>
+      <line x1="36" y1="28" x2="44" y2="28" stroke="#90A4AE" stroke-width="2" stroke-linecap="round"/>
+      <polygon points="31,22 34,26 32,26 35,32 30,27 32,27" fill="#EF6C00"/>
+      <g transform="translate(33,28)">
+        <line x1="-3" y1="-3" x2="3" y2="3" stroke="#EF5350" stroke-width="2" stroke-linecap="round"/>
+        <line x1="3" y1="-3" x2="-3" y2="3" stroke="#EF5350" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </svg>
+    <text x="137" y="120" text-anchor="middle" font-size="10" fill="#37474F">连接异常</text>
+    <!-- resource_bottleneck 元素 (nested SVG with viewBox) -->
+    <svg x="195" y="48" width="75" height="55" viewBox="0 0 65 60" preserveAspectRatio="xMidYMid meet">
+      <rect x="2" y="2" width="61" height="56" rx="8" fill="url(#el_rbBg)" stroke="#F48FB1" stroke-width="1.2"/>
+      <path d="M14,12 L50,12 L38,28 L38,44 L26,44 L26,28 Z" fill="#1565C0" opacity="0.15" stroke="#1565C0" stroke-width="1.2"/>
+      <polygon points="26,8 32,4 32,6 38,6 38,4 44,8 38,8 38,10 32,10 32,8" fill="#1565C0" opacity="0.5"/>
+      <line x1="22" y1="28" x2="26" y2="28" stroke="#EF5350" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="38" y1="28" x2="42" y2="28" stroke="#EF5350" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="48" y="20" font-family="Arial,sans-serif" font-size="4.5" fill="#1565C0">CPU</text>
+      <rect x="48" y="22" width="10" height="3" rx="1" fill="#E0E0E0"/>
+      <rect x="48" y="22" width="9" height="3" rx="1" fill="#EF5350"/>
+      <text x="48" y="32" font-family="Arial,sans-serif" font-size="4.5" fill="#1565C0">Mem</text>
+      <rect x="48" y="34" width="10" height="3" rx="1" fill="#E0E0E0"/>
+      <rect x="48" y="34" width="8" height="3" rx="1" fill="#EF6C00"/>
+      <text x="48" y="44" font-family="Arial,sans-serif" font-size="4.5" fill="#1565C0">IO</text>
+      <rect x="48" y="46" width="10" height="3" rx="1" fill="#E0E0E0"/>
+      <rect x="48" y="46" width="7" height="3" rx="1" fill="#43A047"/>
+      <text x="32" y="52" font-family="Arial,sans-serif" font-size="8" fill="#EF5350" text-anchor="middle" font-weight="bold">!</text>
+    </svg>
+    <text x="232" y="120" text-anchor="middle" font-size="10" fill="#37474F">资源瓶颈</text>
+    <!-- 底部说明 -->
+    <text x="140" y="148" text-anchor="middle" font-size="9" fill="#78909C">当出现上述异常时，智能诊断机制</text>
+    <text x="140" y="163" text-anchor="middle" font-size="9" fill="#78909C">自动触发诊断流程</text>
+  </g>
+
+  <!-- 底部中间：持续感知机制 -->
+  <g transform="translate(460, 420)">
+    <g filter="url(#cardShadow)">
+      <rect width="280" height="180" rx="12" fill="#fff"/>
+    </g>
+    <rect width="280" height="36" rx="12" fill="#43A047" opacity="0.08"/>
+    <rect y="24" width="280" height="12" fill="#43A047" opacity="0.08"/>
+    <text x="140" y="26" text-anchor="middle" font-size="13" fill="#43A047" font-weight="bold">持续感知机制</text>
+    <g transform="translate(30, 55)">
+      <rect x="0" y="10" width="50" height="35" rx="6" fill="#E3F2FD" stroke="#90CAF9" stroke-width="1"/>
+      <text x="25" y="23" text-anchor="middle" font-size="8" fill="#1565C0">性能指标</text>
+      <text x="25" y="35" text-anchor="middle" font-size="8" fill="#1565C0">日志/事件</text>
+      <line x1="55" y1="28" x2="85" y2="28" stroke="#1565C0" stroke-width="2" marker-end="url(#flowArrow)"/>
+      <rect x="90" y="5" width="60" height="45" rx="8" fill="#E8F5E9" stroke="#81C784" stroke-width="1"/>
+      <text x="120" y="23" text-anchor="middle" font-size="8" fill="#2E7D32">智能分析</text>
+      <text x="120" y="35" text-anchor="middle" font-size="8" fill="#2E7D32">引擎</text>
+      <line x1="155" y1="28" x2="185" y2="28" stroke="#43A047" stroke-width="2" marker-end="url(#flowArrowGreen)"/>
+      <rect x="190" y="10" width="50" height="35" rx="6" fill="#FFF3E0" stroke="#FFCC80" stroke-width="1"/>
+      <text x="215" y="23" text-anchor="middle" font-size="8" fill="#EF6C00">异常判定</text>
+      <text x="215" y="35" text-anchor="middle" font-size="8" fill="#EF6C00">根因报告</text>
+    </g>
+    <text x="140" y="132" text-anchor="middle" font-size="9" fill="#78909C">基于数据库运行状态的持续感知</text>
+    <text x="140" y="147" text-anchor="middle" font-size="9" fill="#78909C">通过多源数据识别异常行为</text>
+    <text x="140" y="162" text-anchor="middle" font-size="9" fill="#78909C">判断是否偏离正常运行区间</text>
+  </g>
+
+  <!-- 底部右侧：多维分析特征 -->
+  <g transform="translate(820, 420)">
+    <g filter="url(#cardShadow)">
+      <rect width="280" height="180" rx="12" fill="#fff"/>
+    </g>
+    <rect width="280" height="36" rx="12" fill="#7B1FA2" opacity="0.08"/>
+    <rect y="24" width="280" height="12" fill="#7B1FA2" opacity="0.08"/>
+    <text x="140" y="26" text-anchor="middle" font-size="13" fill="#7B1FA2" font-weight="bold">多维分析特征</text>
+    <g transform="translate(20, 50)">
+      <circle cx="8" cy="8" r="4" fill="#1565C0" opacity="0.7"/>
+      <text x="18" y="12" font-size="11" fill="#37474F">不再局限于单一指标</text>
+      <circle cx="8" cy="32" r="4" fill="#EF6C00" opacity="0.7"/>
+      <text x="18" y="36" font-size="11" fill="#37474F">多指标关联分析</text>
+      <circle cx="8" cy="56" r="4" fill="#43A047" opacity="0.7"/>
+      <text x="18" y="60" font-size="11" fill="#37474F">刻画系统整体状态变化</text>
+      <circle cx="8" cy="80" r="4" fill="#7B1FA2" opacity="0.7"/>
+      <text x="18" y="84" font-size="11" fill="#37474F">故障发生时变化特征</text>
+      <circle cx="8" cy="104" r="4" fill="#C62828" opacity="0.7"/>
+      <text x="18" y="108" font-size="11" fill="#37474F">减少误报和漏报</text>
+    </g>
+  </g>
+
+  <!-- ===== 阶段编号标签 ===== -->
+  <g>
+    <circle cx="60" cy="105" r="12" fill="#1565C0"/>
+    <text x="60" y="110" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">1</text>
+    <circle cx="305" cy="105" r="12" fill="#EF6C00"/>
+    <text x="305" y="110" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">2</text>
+    <circle cx="550" cy="105" r="12" fill="#7B1FA2"/>
+    <text x="550" y="110" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">3</text>
+    <circle cx="795" cy="105" r="12" fill="#C62828"/>
+    <text x="795" y="110" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">4</text>
+    <circle cx="1040" cy="105" r="12" fill="#2E7D32"/>
+    <text x="1040" y="110" text-anchor="middle" font-size="12" fill="#fff" font-weight="bold">5</text>
+  </g>
+
+  <!-- ===== 底部版权 ===== -->
+  <text x="600" y="635" text-anchor="middle" font-size="9" fill="#B0BEC5">数据库智能故障诊断与根因分析 — 技术架构图</text>
+</svg>

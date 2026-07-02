@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 调度器：中心齿轮+分发箭头 -->
+  <circle cx="32" cy="28" r="14" fill="#E8F5E9" stroke="#43A047" stroke-width="1.5"/>
+  <!-- 齿轮齿 -->
+  <path d="M32 12 L34 16 L30 16 Z" fill="#43A047"/>
+  <path d="M32 44 L34 40 L30 40 Z" fill="#43A047"/>
+  <path d="M16 28 L20 30 L20 26 Z" fill="#43A047"/>
+  <path d="M48 28 L44 30 L44 26 Z" fill="#43A047"/>
+  <!-- 内圈 -->
+  <circle cx="32" cy="28" r="7" fill="none" stroke="#43A047" stroke-width="1.5"/>
+  <circle cx="32" cy="28" r="3" fill="#43A047"/>
+  <!-- 分发箭头 -->
+  <path d="M24 44 L16 56" stroke="#43A047" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M32 44 L32 56" stroke="#43A047" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M40 44 L48 56" stroke="#43A047" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <circle cx="16" cy="58" r="3" fill="#A5D6A7"/>
+  <circle cx="32" cy="58" r="3" fill="#A5D6A7"/>
+  <circle cx="48" cy="58" r="3" fill="#A5D6A7"/>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 告警铃铛图标：带红色警告圆点的铃铛，适用于通知/告警场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" font-family="'Microsoft YaHei', 'PingFang SC', sans-serif">
+  <circle cx="40" cy="40" r="32" fill="none" stroke="#90A4AE" stroke-width="2"/>
+  <!-- 铃铛 -->
+  <path d="M30,33 C30,21 36,15 40,15 C44,15 50,21 50,33 L50,43 L30,43 Z" fill="none" stroke="#546E7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="30" y1="43" x2="50" y2="43" stroke="#546E7A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M36,47 C36,50 38,52 40,52 C42,52 44,50 44,47" fill="none" stroke="#546E7A" stroke-width="1.5"/>
+  <!-- 红色警告圆点 -->
+  <circle cx="52" cy="20" r="7" fill="#E53935"/>
+  <text x="52" y="24" text-anchor="middle" font-size="8" fill="white" font-weight="bold">!</text>
+</svg>

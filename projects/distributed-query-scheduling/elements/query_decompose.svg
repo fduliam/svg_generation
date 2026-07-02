@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 查询分解：一个文档分裂为多个碎片 -->
+  <rect x="20" y="8" width="24" height="30" rx="3" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+  <line x1="25" y1="16" x2="39" y2="16" stroke="#1565C0" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="25" y1="21" x2="39" y2="21" stroke="#1565C0" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="25" y1="26" x2="35" y2="26" stroke="#1565C0" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- 分裂箭头 -->
+  <path d="M32 40 L22 52" stroke="#1565C0" stroke-width="1.5" fill="none" marker-end="url(#arr1)"/>
+  <path d="M32 40 L32 52" stroke="#1565C0" stroke-width="1.5" fill="none" marker-end="url(#arr1)"/>
+  <path d="M32 40 L42 52" stroke="#1565C0" stroke-width="1.5" fill="none" marker-end="url(#arr1)"/>
+  <defs>
+    <marker id="arr1" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="#1565C0" stroke-width="1"/>
+    </marker>
+  </defs>
+  <!-- 小碎片 -->
+  <rect x="16" y="53" width="12" height="8" rx="2" fill="#BBDEFB" stroke="#1565C0" stroke-width="1"/>
+  <rect x="26" y="53" width="12" height="8" rx="2" fill="#BBDEFB" stroke="#1565C0" stroke-width="1"/>
+  <rect x="36" y="53" width="12" height="8" rx="2" fill="#BBDEFB" stroke="#1565C0" stroke-width="1"/>
+</svg>

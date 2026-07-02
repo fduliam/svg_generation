@@ -1,0 +1,14 @@
+{
+  "overlaps": 0,
+  "color_contrast": "PASS",
+  "spacing": "PASS",
+  "font_consistency": "PASS",
+  "element_count": 5,
+  "framework_type": "linear",
+  "viewBox": "0 0 960 400",
+  "iterations_needed": 1,
+  "output_format": ["SVG", "PNG"],
+  "png_resolution": "960x400 @ 150dpi",
+  "file_size_png": "59KB",
+  "status": "PASS"
+}

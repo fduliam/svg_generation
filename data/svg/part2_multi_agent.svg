@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 480" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif">
+  <defs>
+    <filter id="cardShadow" x="-1%" y="-1%" width="102%" height="102%">
+      <feDropShadow dx="0" dy="1" stdDeviation="3" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+    <marker id="grayArrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <polygon points="0,0 8,4 0,8" fill="#757575"/>
+    </marker>
+    <marker id="grayArrowLeft" markerWidth="8" markerHeight="8" refX="2" refY="4" orient="auto">
+      <polygon points="8,0 0,4 8,8" fill="#757575"/>
+    </marker>
+  </defs>
+
+  <!-- 全局背景 -->
+  <rect width="1440" height="480" fill="#F7F8FA"/>
+
+  <!-- 主卡片 -->
+  <rect x="30" y="15" width="1380" height="450" rx="14" fill="#FFFFFF" filter="url(#cardShadow)"/>
+
+  <!-- 标题 -->
+  <text x="720" y="52" text-anchor="middle" font-size="22" font-weight="bold" fill="#222">多智能体协同架构</text>
+
+  <!-- ===== 左侧: 用户/运维人员 ===== -->
+  <rect x="52" y="85" width="135" height="36" rx="6" fill="none" stroke="#E53935" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="120" y="108" text-anchor="middle" font-size="11" fill="#E53935" font-weight="bold">用户 / 运维人员</text>
+
+  <!-- 人物图标组 -->
+  <g transform="translate(82, 135)">
+    <!-- 大人物 -->
+    <circle cx="20" cy="12" r="12" fill="#1565C0"/>
+    <circle cx="20" cy="5" r="6" fill="#E3F2FD"/>
+    <ellipse cx="20" cy="18" rx="9" ry="4.5" fill="#E3F2FD"/>
+    <!-- 小人物 -->
+    <circle cx="50" cy="18" r="10" fill="#64B5F6"/>
+    <circle cx="50" cy="12" r="5" fill="#E3F2FD"/>
+    <ellipse cx="50" cy="23" rx="7" ry="3.5" fill="#E3F2FD"/>
+  </g>
+
+  <!-- 右向箭头: 自然语言交互 -->
+  <g transform="translate(168, 130)">
+    <text x="40" y="-4" text-anchor="middle" font-size="9" fill="#666">自然语言交互</text>
+    <rect x="5" y="3" width="55" height="7" rx="3.5" fill="#9E9E9E"/>
+    <polygon points="62,6.5 72,0 72,13" fill="#9E9E9E"/>
+  </g>
+
+  <!-- 左向箭头: 诊断报告 -->
+  <g transform="translate(168, 170)">
+    <polygon points="5,6.5 -5,0 -5,13" fill="#9E9E9E"/>
+    <rect x="5" y="3" width="55" height="7" rx="3.5" fill="#9E9E9E"/>
+    <text x="40" y="25" text-anchor="middle" font-size="9" fill="#666">诊断报告 / 处置建议</text>
+  </g>
+
+  <!-- ===== 多智能体协同区域 ===== -->
+  <rect x="255" y="72" width="590" height="210" rx="10" fill="#F8FBFF" stroke="#90CAF9" stroke-width="1.5"/>
+  <text x="550" y="95" text-anchor="middle" font-size="14" font-weight="bold" fill="#1565C0">多智能体协同</text>
+
+  <!-- 知识问答智能体 -->
+  <g transform="translate(278, 108)">
+    <rect x="0" y="0" width="120" height="105" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <rect x="10" y="8" width="100" height="22" rx="4" fill="#1565C0"/>
+    <text x="60" y="23" text-anchor="middle" font-size="10" fill="white" font-weight="bold">知识问答智能体</text>
+    <!-- 机器人图标 -->
+    <circle cx="38" cy="55" r="14" fill="#E3F2FD"/>
+    <rect x="31" y="49" width="14" height="10" rx="3" fill="#1565C0"/>
+    <circle cx="35" cy="53" r="2" fill="white"/>
+    <circle cx="41" cy="53" r="2" fill="white"/>
+    <!-- 对话图标 -->
+    <circle cx="82" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="82" y="59" text-anchor="middle" font-size="13">💬</text>
+    <text x="60" y="82" text-anchor="middle" font-size="9" fill="#555">知识检索</text>
+    <text x="60" y="95" text-anchor="middle" font-size="9" fill="#555">解答咨询</text>
+  </g>
+
+  <!-- 连接箭头 -->
+  <path d="M402,160 L418,160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#grayArrow)"/>
+
+  <!-- 故障排查智能体 -->
+  <g transform="translate(423, 108)">
+    <rect x="0" y="0" width="120" height="105" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <rect x="10" y="8" width="100" height="22" rx="4" fill="#1565C0"/>
+    <text x="60" y="23" text-anchor="middle" font-size="10" fill="white" font-weight="bold">故障排查智能体</text>
+    <circle cx="38" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="38" y="59" text-anchor="middle" font-size="13">🔍</text>
+    <circle cx="82" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="82" y="59" text-anchor="middle" font-size="13">📈</text>
+    <text x="60" y="82" text-anchor="middle" font-size="9" fill="#555">分析指标</text>
+    <text x="60" y="95" text-anchor="middle" font-size="9" fill="#555">定位根因</text>
+  </g>
+
+  <!-- 连接箭头 -->
+  <path d="M547,160 L563,160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#grayArrow)"/>
+
+  <!-- 工具调用智能体 -->
+  <g transform="translate(568, 108)">
+    <rect x="0" y="0" width="120" height="105" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <rect x="10" y="8" width="100" height="22" rx="4" fill="#1565C0"/>
+    <text x="60" y="23" text-anchor="middle" font-size="10" fill="white" font-weight="bold">工具调用智能体</text>
+    <circle cx="38" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="38" y="59" text-anchor="middle" font-size="13">🔧</text>
+    <circle cx="82" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="82" y="59" text-anchor="middle" font-size="13">🖥️</text>
+    <text x="60" y="82" text-anchor="middle" font-size="9" fill="#555">调用工具</text>
+    <text x="60" y="95" text-anchor="middle" font-size="9" fill="#555">执行诊断</text>
+  </g>
+
+  <!-- 连接箭头 -->
+  <path d="M692,160 L708,160" stroke="#BDBDBD" stroke-width="2" marker-end="url(#grayArrow)"/>
+
+  <!-- 告警治理智能体 -->
+  <g transform="translate(713, 108)">
+    <rect x="0" y="0" width="120" height="105" rx="8" fill="white" stroke="#E0E0E0" stroke-width="1"/>
+    <rect x="10" y="8" width="100" height="22" rx="4" fill="#1565C0"/>
+    <text x="60" y="23" text-anchor="middle" font-size="10" fill="white" font-weight="bold">告警治理智能体</text>
+    <circle cx="38" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="38" y="59" text-anchor="middle" font-size="13">🛡️</text>
+    <circle cx="82" cy="55" r="14" fill="#E3F2FD"/>
+    <text x="82" y="59" text-anchor="middle" font-size="13">📋</text>
+    <text x="60" y="82" text-anchor="middle" font-size="9" fill="#555">降噪去重</text>
+    <text x="60" y="95" text-anchor="middle" font-size="9" fill="#555">策略优化</text>
+  </g>
+
+  <!-- 协作机制条 -->
+  <rect x="365" y="237" width="310" height="28" rx="6" fill="#FFF8E1" stroke="#FBC02D" stroke-width="1"/>
+  <text x="520" y="256" text-anchor="middle" font-size="10" fill="#E65100" font-weight="bold">协作机制：信息共享、任务分配、进度同步、结果汇总</text>
+
+  <!-- ===== 输出箭头 ===== -->
+  <text x="870" y="148" font-size="9" fill="#666">输出</text>
+  <path d="M860,158 L898,158" stroke="#9E9E9E" stroke-width="2.5" marker-end="url(#grayArrow)"/>
+
+  <!-- 综合诊断报告 -->
+  <g transform="translate(910, 118)">
+    <rect x="0" y="0" width="60" height="78" rx="5" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1"/>
+    <rect x="8" y="10" width="44" height="5" rx="2" fill="#BDBDBD"/>
+    <rect x="8" y="19" width="44" height="5" rx="2" fill="#BDBDBD"/>
+    <rect x="8" y="28" width="32" height="5" rx="2" fill="#BDBDBD"/>
+    <rect x="8" y="37" width="44" height="5" rx="2" fill="#E0E0E0"/>
+    <rect x="8" y="46" width="26" height="5" rx="2" fill="#E0E0E0"/>
+    <rect x="8" y="55" width="38" height="5" rx="2" fill="#E0E0E0"/>
+    <rect x="8" y="64" width="30" height="5" rx="2" fill="#E0E0E0"/>
+  </g>
+  <text x="940" y="212" text-anchor="middle" font-size="9" fill="#555">综合诊断报告</text>
+  <text x="940" y="226" text-anchor="middle" font-size="9" fill="#555">处置建议</text>
+
+  <!-- 箭头到RAG -->
+  <path d="M975,158 L1015,158" stroke="#9E9E9E" stroke-width="2.5" marker-end="url(#grayArrow)"/>
+
+  <!-- ===== 检索增强生成（RAG）区域 ===== -->
+  <rect x="1028" y="72" width="365" height="210" rx="10" fill="#F8FBFF" stroke="#90CAF9" stroke-width="1.5"/>
+  <text x="1210" y="95" text-anchor="middle" font-size="14" font-weight="bold" fill="#1565C0">检索增强生成（RAG）</text>
+
+  <!-- 检索图标 -->
+  <g transform="translate(1055, 115)">
+    <text x="25" y="-4" text-anchor="middle" font-size="9" fill="#666">检索</text>
+    <circle cx="25" cy="22" r="22" fill="#E3F2FD" stroke="#1565C0" stroke-width="1.5"/>
+    <circle cx="21" cy="19" r="9" fill="none" stroke="#1565C0" stroke-width="2"/>
+    <line x1="27" y1="25" x2="34" y2="32" stroke="#1565C0" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 箭头 -->
+  <path d="M1108,137 L1142,137" stroke="#BDBDBD" stroke-width="2" marker-end="url(#grayArrow)"/>
+
+  <!-- 大模型 -->
+  <g transform="translate(1155, 108)">
+    <text x="40" y="-4" text-anchor="middle" font-size="9" fill="#666">大模型</text>
+    <rect x="0" y="5" width="80" height="55" rx="8" fill="white" stroke="#1565C0" stroke-width="1.5"/>
+    <!-- 网络/AI图标 -->
+    <circle cx="40" cy="32" r="16" fill="none" stroke="#1565C0" stroke-width="1.2"/>
+    <circle cx="40" cy="32" r="8" fill="none" stroke="#1565C0" stroke-width="0.8"/>
+    <line x1="40" y1="16" x2="40" y2="48" stroke="#1565C0" stroke-width="0.8"/>
+    <line x1="24" y1="32" x2="56" y2="32" stroke="#1565C0" stroke-width="0.8"/>
+    <path d="M27,21 Q40,28 53,21" fill="none" stroke="#1565C0" stroke-width="0.8"/>
+    <path d="M27,43 Q40,36 53,43" fill="none" stroke="#1565C0" stroke-width="0.8"/>
+  </g>
+
+  <!-- 箭头 -->
+  <text x="1252" y="130" font-size="9" fill="#666">生成</text>
+  <path d="M1240,137 L1275,137" stroke="#BDBDBD" stroke-width="2" marker-end="url(#grayArrow)"/>
+
+  <!-- 生成结果 -->
+  <g transform="translate(1288, 112)">
+    <rect x="0" y="0" width="52" height="55" rx="5" fill="#E3F2FD" stroke="#1565C0" stroke-width="1"/>
+    <rect x="8" y="8" width="36" height="4" rx="2" fill="#90CAF9"/>
+    <rect x="8" y="16" width="36" height="4" rx="2" fill="#90CAF9"/>
+    <rect x="8" y="24" width="24" height="4" rx="2" fill="#90CAF9"/>
+    <rect x="8" y="32" width="36" height="4" rx="2" fill="#BBDEFB"/>
+    <rect x="8" y="40" width="20" height="4" rx="2" fill="#BBDEFB"/>
+  </g>
+
+  <!-- 企业私有知识库标题 -->
+  <rect x="1108" y="192" width="180" height="24" rx="5" fill="#E3F2FD"/>
+  <text x="1198" y="209" text-anchor="middle" font-size="11" font-weight="bold" fill="#1565C0">企业私有知识库</text>
+
+  <!-- 知识库图标行 -->
+  <g transform="translate(1098, 226)">
+    <!-- 运维文档 -->
+    <rect x="10" y="0" width="45" height="36" rx="4" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="0.8"/>
+    <rect x="16" y="6" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="16" y="13" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="16" y="20" width="20" height="4" rx="1" fill="#E0E0E0"/>
+    <rect x="16" y="27" width="26" height="4" rx="1" fill="#E0E0E0"/>
+    <text x="32" y="50" text-anchor="middle" font-size="8" fill="#555">运维文档</text>
+
+    <!-- 历史故障案例 -->
+    <rect x="72" y="0" width="45" height="36" rx="4" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="0.8"/>
+    <rect x="78" y="6" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="78" y="13" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="78" y="20" width="20" height="4" rx="1" fill="#E0E0E0"/>
+    <rect x="78" y="27" width="26" height="4" rx="1" fill="#E0E0E0"/>
+    <text x="94" y="50" text-anchor="middle" font-size="8" fill="#555">历史故障案例</text>
+
+    <!-- 配置规范 -->
+    <rect x="134" y="0" width="45" height="36" rx="4" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="0.8"/>
+    <rect x="140" y="6" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="140" y="13" width="32" height="4" rx="1" fill="#BDBDBD"/>
+    <rect x="140" y="20" width="20" height="4" rx="1" fill="#E0E0E0"/>
+    <rect x="140" y="27" width="26" height="4" rx="1" fill="#E0E0E0"/>
+    <text x="156" y="50" text-anchor="middle" font-size="8" fill="#555">配置规范</text>
+  </g>
+
+  <!-- 分割虚线 -->
+  <line x1="50" y1="398" x2="1390" y2="398" stroke="#BDBDBD" stroke-width="1.2" stroke-dasharray="8,5"/>
+
+  <!-- 目标文字 -->
+  <text x="720" y="432" text-anchor="middle" font-size="14" fill="#1565C0" font-weight="bold">目标：提升诊断全面性与准确性，适配不同业务场景与运维需求，输出专业、可信的诊断建议</text>
+
+</svg>

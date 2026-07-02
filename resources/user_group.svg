@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 用户群组图标：大小两个人物剪影，适用于用户/团队/运维人员场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 75 45">
+  <!-- 主用户（大） -->
+  <circle cx="22" cy="14" r="13" fill="#1565C0"/>
+  <circle cx="22" cy="7" r="7" fill="#E3F2FD"/>
+  <ellipse cx="22" cy="20" rx="10" ry="5" fill="#E3F2FD"/>
+  <!-- 副用户（小） -->
+  <circle cx="52" cy="19" r="11" fill="#64B5F6"/>
+  <circle cx="52" cy="13" r="5.5" fill="#E3F2FD"/>
+  <ellipse cx="52" cy="24" rx="8" ry="4" fill="#E3F2FD"/>
+</svg>

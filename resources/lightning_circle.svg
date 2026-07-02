@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 闪电执行圆圈：橙色圆底+闪电图标，适用于执行/动作/触发场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44">
+  <circle cx="22" cy="22" r="18" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.8"/>
+  <path d="M18,14 L23,14 L21,21 L28,21 L19,34 L22,25 L16,25 Z" fill="#EF6C00"/>
+</svg>

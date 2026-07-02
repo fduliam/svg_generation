@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 数据列表卡片：带横条的小卡片，适用于表格/拓扑/数据展示场景 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 65 50">
+  <rect x="0" y="0" width="65" height="50" rx="5" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1"/>
+  <rect x="7" y="7" width="50" height="6" rx="2" fill="#BBDEFB"/>
+  <rect x="7" y="16" width="50" height="6" rx="2" fill="#BBDEFB"/>
+  <rect x="7" y="25" width="50" height="6" rx="2" fill="#BBDEFB"/>
+  <rect x="7" y="34" width="32" height="6" rx="2" fill="#E0E0E0"/>
+</svg>
